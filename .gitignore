@@ -1,0 +1,127 @@
+# ============================================
+# Python
+# ============================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ============================================
+# Jupyter
+# ============================================
+
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ============================================
+# IDEs and editors
+# ============================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================================
+# macOS
+# ============================================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ============================================
+# Raw and processed datasets
+# ============================================
+
+# Never commit large sequencing datasets
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Keep empty folders in Git
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Common single-cell data formats
+*.h5ad
+*.h5
+*.hdf5
+*.loom
+*.mtx
+*.mtx.gz
+*.rds
+*.rda
+
+# Compressed dataset archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.gz
+*.bz2
+*.xz
+
+# ============================================
+# Model outputs and experiment artifacts
+# ============================================
+
+models/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+
+# ============================================
+# Generated results
+# ============================================
+
+results/
+outputs/
+logs/
+wandb/
+mlruns/
+
+# ============================================
+# Temporary files
+# ============================================
+
+tmp/
+temp/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ============================================
+# Secrets and local configuration
+# ============================================
+
+.env
+.env.*
+!.env.example
+secrets.*
+credentials.*
